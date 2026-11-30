@@ -1,23 +1,27 @@
 {
-  "generated_at": "2026-11-29T23:55:13.482047+00:00",
+  "generated_at": "2026-11-30T00:15:18.284479+00:00",
   "wti": {
     "date": "2026-11-29",
     "data": [
       {
+        "delivery": "2026-12",
+        "price": 83.98
+      },
+      {
         "delivery": "2027-01",
-        "price": 83.22
+        "price": 83.31
       },
       {
         "delivery": "2027-02",
-        "price": 82.05
+        "price": 82.07
       },
       {
         "delivery": "2027-03",
-        "price": 80.86
+        "price": 80.9
       },
       {
         "delivery": "2027-04",
-        "price": 79.71
+        "price": 79.54
       },
       {
         "delivery": "2027-05",
@@ -49,7 +53,7 @@
       },
       {
         "delivery": "2027-12",
-        "price": 72.13
+        "price": 72.12
       },
       {
         "delivery": "2028-01",
@@ -141,32 +145,28 @@
     "date": "2026-11-29",
     "data": [
       {
-        "delivery": "2026-12",
-        "price": 3.269
-      },
-      {
         "delivery": "2027-01",
-        "price": 3.43
+        "price": 3.433
       },
       {
         "delivery": "2027-02",
-        "price": 3.049
+        "price": 3.052
       },
       {
         "delivery": "2027-03",
-        "price": 2.33
+        "price": 2.331
       },
       {
         "delivery": "2027-04",
-        "price": 2.306
+        "price": 2.305
       },
       {
         "delivery": "2027-05",
-        "price": 2.368
+        "price": 2.371
       },
       {
         "delivery": "2027-06",
-        "price": 2.545
+        "price": 2.543
       },
       {
         "delivery": "2027-07",
@@ -174,7 +174,7 @@
       },
       {
         "delivery": "2027-08",
-        "price": 2.895
+        "price": 2.897
       },
       {
         "delivery": "2027-09",
