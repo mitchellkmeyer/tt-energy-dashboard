@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-02T18:20:28.643503+00:00",
+  "generated_at": "2026-12-02T18:40:30.117793+00:00",
   "wti": {
     "date": "2026-12-02",
     "data": [
       {
         "delivery": "2027-01",
-        "price": 86.89
+        "price": 86.71
       },
       {
         "delivery": "2027-02",
-        "price": 85.69
+        "price": 85.54
       },
       {
         "delivery": "2027-03",
-        "price": 84.44
+        "price": 84.34
       },
       {
         "delivery": "2027-04",
-        "price": 83.09
+        "price": 83.03
       },
       {
         "delivery": "2027-05",
@@ -25,15 +25,15 @@
       },
       {
         "delivery": "2027-06",
-        "price": 80.47
+        "price": 80.48
       },
       {
         "delivery": "2027-07",
-        "price": 79.24
+        "price": 79.23
       },
       {
         "delivery": "2027-08",
-        "price": 78.04
+        "price": 78.07
       },
       {
         "delivery": "2027-09",
@@ -41,7 +41,7 @@
       },
       {
         "delivery": "2027-10",
-        "price": 75.85
+        "price": 75.84
       },
       {
         "delivery": "2027-11",
@@ -49,7 +49,7 @@
       },
       {
         "delivery": "2027-12",
-        "price": 74.05
+        "price": 74.08
       },
       {
         "delivery": "2028-01",
@@ -61,7 +61,7 @@
       },
       {
         "delivery": "2028-03",
-        "price": 71.93
+        "price": 71.99
       },
       {
         "delivery": "2028-04",
@@ -73,7 +73,7 @@
       },
       {
         "delivery": "2028-06",
-        "price": 70.58
+        "price": 70.52
       },
       {
         "delivery": "2028-07",
@@ -97,7 +97,7 @@
       },
       {
         "delivery": "2028-12",
-        "price": 68.74
+        "price": 68.79
       },
       {
         "delivery": "2029-01",
@@ -146,63 +146,63 @@
     "data": [
       {
         "delivery": "2027-01",
-        "price": 3.495
+        "price": 3.491
       },
       {
         "delivery": "2027-02",
-        "price": 3.095
+        "price": 3.09
       },
       {
         "delivery": "2027-03",
-        "price": 2.383
+        "price": 2.378
       },
       {
         "delivery": "2027-04",
-        "price": 2.356
+        "price": 2.352
       },
       {
         "delivery": "2027-05",
-        "price": 2.422
+        "price": 2.418
       },
       {
         "delivery": "2027-06",
-        "price": 2.6
+        "price": 2.598
       },
       {
         "delivery": "2027-07",
-        "price": 2.85
+        "price": 2.848
       },
       {
         "delivery": "2027-08",
-        "price": 2.935
+        "price": 2.934
       },
       {
         "delivery": "2027-09",
-        "price": 2.922
+        "price": 2.919
       },
       {
         "delivery": "2027-10",
-        "price": 2.994
+        "price": 2.993
       },
       {
         "delivery": "2027-11",
-        "price": 3.257
+        "price": 3.254
       },
       {
         "delivery": "2027-12",
-        "price": 3.863
+        "price": 3.86
       },
       {
         "delivery": "2028-01",
-        "price": 4.334
+        "price": 4.332
       },
       {
         "delivery": "2028-02",
-        "price": 3.932
+        "price": 3.93
       },
       {
         "delivery": "2028-03",
-        "price": 3.232
+        "price": 3.231
       },
       {
         "delivery": "2028-04",
@@ -210,11 +210,11 @@
       },
       {
         "delivery": "2028-05",
-        "price": 3.064
+        "price": 3.058
       },
       {
         "delivery": "2028-06",
-        "price": 3.221
+        "price": 3.215
       },
       {
         "delivery": "2028-07",
@@ -222,11 +222,11 @@
       },
       {
         "delivery": "2028-08",
-        "price": 3.483
+        "price": 3.476
       },
       {
         "delivery": "2028-09",
-        "price": 3.456
+        "price": 3.454
       },
       {
         "delivery": "2028-10",
@@ -234,7 +234,7 @@
       },
       {
         "delivery": "2028-11",
-        "price": 3.688
+        "price": 3.675
       },
       {
         "delivery": "2028-12",
