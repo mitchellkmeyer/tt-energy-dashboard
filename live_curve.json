@@ -1,55 +1,55 @@
 {
-  "generated_at": "2026-12-02T14:15:28.147508+00:00",
+  "generated_at": "2026-12-02T14:40:16.396046+00:00",
   "wti": {
     "date": "2026-12-02",
     "data": [
       {
         "delivery": "2027-01",
-        "price": 87.11
+        "price": 87.41
       },
       {
         "delivery": "2027-02",
-        "price": 86.03
+        "price": 86.26
       },
       {
         "delivery": "2027-03",
-        "price": 84.8
+        "price": 85.01
       },
       {
         "delivery": "2027-04",
-        "price": 83.49
+        "price": 83.64
       },
       {
         "delivery": "2027-05",
-        "price": 82.21
+        "price": 82.32
       },
       {
         "delivery": "2027-06",
-        "price": 80.89
+        "price": 80.97
       },
       {
         "delivery": "2027-07",
-        "price": 79.55
+        "price": 79.69
       },
       {
         "delivery": "2027-08",
-        "price": 78.38
+        "price": 78.54
       },
       {
         "delivery": "2027-09",
-        "price": 77.4
+        "price": 77.38
       },
       {
         "delivery": "2027-10",
-        "price": 76.23
+        "price": 76.31
       },
       {
         "delivery": "2027-11",
-        "price": 75.44
+        "price": 75.38
       },
       {
         "delivery": "2027-12",
-        "price": 74.55
+        "price": 74.46
       },
       {
         "delivery": "2028-01",
@@ -61,7 +61,7 @@
       },
       {
         "delivery": "2028-03",
-        "price": 72.44
+        "price": 72.36
       },
       {
         "delivery": "2028-04",
@@ -73,7 +73,7 @@
       },
       {
         "delivery": "2028-06",
-        "price": 70.98
+        "price": 70.92
       },
       {
         "delivery": "2028-07",
@@ -97,7 +97,7 @@
       },
       {
         "delivery": "2028-12",
-        "price": 69.16
+        "price": 69.1
       },
       {
         "delivery": "2029-01",
@@ -137,7 +137,7 @@
       },
       {
         "delivery": "2029-12",
-        "price": 66.22
+        "price": 66.08
       }
     ]
   },
@@ -146,15 +146,15 @@
     "data": [
       {
         "delivery": "2027-01",
-        "price": 3.476
+        "price": 3.482
       },
       {
         "delivery": "2027-02",
-        "price": 3.087
+        "price": 3.092
       },
       {
         "delivery": "2027-03",
-        "price": 2.381
+        "price": 2.386
       },
       {
         "delivery": "2027-04",
@@ -162,23 +162,23 @@
       },
       {
         "delivery": "2027-05",
-        "price": 2.428
+        "price": 2.424
       },
       {
         "delivery": "2027-06",
-        "price": 2.602
+        "price": 2.6
       },
       {
         "delivery": "2027-07",
-        "price": 2.848
+        "price": 2.847
       },
       {
         "delivery": "2027-08",
-        "price": 2.937
+        "price": 2.935
       },
       {
         "delivery": "2027-09",
-        "price": 2.926
+        "price": 2.925
       },
       {
         "delivery": "2027-10",
@@ -186,27 +186,27 @@
       },
       {
         "delivery": "2027-11",
-        "price": 3.256
+        "price": 3.257
       },
       {
         "delivery": "2027-12",
-        "price": 3.867
+        "price": 3.871
       },
       {
         "delivery": "2028-01",
-        "price": 4.337
+        "price": 4.341
       },
       {
         "delivery": "2028-02",
-        "price": 3.943
+        "price": 3.944
       },
       {
         "delivery": "2028-03",
-        "price": 3.238
+        "price": 3.237
       },
       {
         "delivery": "2028-04",
-        "price": 3.031
+        "price": 3.03
       },
       {
         "delivery": "2028-05",
@@ -214,11 +214,11 @@
       },
       {
         "delivery": "2028-06",
-        "price": 3.221
+        "price": 3.22
       },
       {
         "delivery": "2028-07",
-        "price": 3.431
+        "price": 3.429
       },
       {
         "delivery": "2028-08",
@@ -230,7 +230,7 @@
       },
       {
         "delivery": "2028-10",
-        "price": 3.507
+        "price": 3.505
       },
       {
         "delivery": "2028-11",
