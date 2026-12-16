@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-16T15:30:30.671425+00:00",
+  "generated_at": "2026-12-16T15:55:11.916523+00:00",
   "wti": {
     "date": "2026-12-16",
     "data": [
       {
         "delivery": "2027-01",
-        "price": 78.0
+        "price": 78.02
       },
       {
         "delivery": "2027-02",
-        "price": 77.51
+        "price": 77.57
       },
       {
         "delivery": "2027-03",
-        "price": 76.94
+        "price": 77.04
       },
       {
         "delivery": "2027-04",
-        "price": 76.19
+        "price": 76.37
       },
       {
         "delivery": "2027-05",
-        "price": 75.41
+        "price": 75.59
       },
       {
         "delivery": "2027-06",
-        "price": 74.65
+        "price": 74.76
       },
       {
         "delivery": "2027-07",
@@ -33,23 +33,23 @@
       },
       {
         "delivery": "2027-08",
-        "price": 72.82
+        "price": 73.0
       },
       {
         "delivery": "2027-09",
-        "price": 72.02
+        "price": 72.35
       },
       {
         "delivery": "2027-10",
-        "price": 71.23
+        "price": 71.52
       },
       {
         "delivery": "2027-11",
-        "price": 70.55
+        "price": 70.71
       },
       {
         "delivery": "2027-12",
-        "price": 70.04
+        "price": 70.19
       },
       {
         "delivery": "2028-01",
@@ -73,7 +73,7 @@
       },
       {
         "delivery": "2028-06",
-        "price": 67.51
+        "price": 67.6
       },
       {
         "delivery": "2028-07",
@@ -97,7 +97,7 @@
       },
       {
         "delivery": "2028-12",
-        "price": 66.46
+        "price": 66.61
       },
       {
         "delivery": "2029-01",
@@ -137,7 +137,7 @@
       },
       {
         "delivery": "2029-12",
-        "price": 64.77
+        "price": 64.82
       }
     ]
   },
@@ -146,55 +146,55 @@
     "data": [
       {
         "delivery": "2027-01",
-        "price": 3.915
+        "price": 3.924
       },
       {
         "delivery": "2027-02",
-        "price": 3.36
+        "price": 3.355
       },
       {
         "delivery": "2027-03",
-        "price": 2.453
+        "price": 2.446
       },
       {
         "delivery": "2027-04",
-        "price": 2.412
+        "price": 2.405
       },
       {
         "delivery": "2027-05",
-        "price": 2.466
+        "price": 2.459
       },
       {
         "delivery": "2027-06",
-        "price": 2.639
+        "price": 2.632
       },
       {
         "delivery": "2027-07",
-        "price": 2.882
+        "price": 2.877
       },
       {
         "delivery": "2027-08",
-        "price": 2.971
+        "price": 2.967
       },
       {
         "delivery": "2027-09",
-        "price": 2.963
+        "price": 2.958
       },
       {
         "delivery": "2027-10",
-        "price": 3.042
+        "price": 3.037
       },
       {
         "delivery": "2027-11",
-        "price": 3.322
+        "price": 3.318
       },
       {
         "delivery": "2027-12",
-        "price": 3.987
+        "price": 3.984
       },
       {
         "delivery": "2028-01",
-        "price": 4.536
+        "price": 4.533
       },
       {
         "delivery": "2028-02",
@@ -202,15 +202,15 @@
       },
       {
         "delivery": "2028-03",
-        "price": 3.26
+        "price": 3.259
       },
       {
         "delivery": "2028-04",
-        "price": 3.045
+        "price": 3.043
       },
       {
         "delivery": "2028-05",
-        "price": 3.081
+        "price": 3.077
       },
       {
         "delivery": "2028-06",
@@ -218,27 +218,27 @@
       },
       {
         "delivery": "2028-07",
-        "price": 3.45
+        "price": 3.446
       },
       {
         "delivery": "2028-08",
-        "price": 3.503
+        "price": 3.497
       },
       {
         "delivery": "2028-09",
-        "price": 3.49
+        "price": 3.472
       },
       {
         "delivery": "2028-10",
-        "price": 3.521
+        "price": 3.519
       },
       {
         "delivery": "2028-11",
-        "price": 3.699
+        "price": 3.698
       },
       {
         "delivery": "2028-12",
-        "price": 4.271
+        "price": 4.244
       },
       {
         "delivery": "2029-01",
@@ -250,7 +250,7 @@
       },
       {
         "delivery": "2029-03",
-        "price": 3.3
+        "price": 3.29
       },
       {
         "delivery": "2029-04",
