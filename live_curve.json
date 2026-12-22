@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:55:17.490982+00:00",
+  "generated_at": "2026-12-22T17:15:20.412093+00:00",
   "wti": {
     "date": "2026-12-22",
     "data": [
@@ -9,47 +9,47 @@
       },
       {
         "delivery": "2027-02",
-        "price": 84.42
+        "price": 84.11
       },
       {
         "delivery": "2027-03",
-        "price": 83.31
+        "price": 82.99
       },
       {
         "delivery": "2027-04",
-        "price": 82.08
+        "price": 81.8
       },
       {
         "delivery": "2027-05",
-        "price": 80.84
+        "price": 80.56
       },
       {
         "delivery": "2027-06",
-        "price": 79.47
+        "price": 79.18
       },
       {
         "delivery": "2027-07",
-        "price": 78.17
+        "price": 77.86
       },
       {
         "delivery": "2027-08",
-        "price": 76.82
+        "price": 76.6
       },
       {
         "delivery": "2027-09",
-        "price": 75.46
+        "price": 75.3
       },
       {
         "delivery": "2027-10",
-        "price": 74.33
+        "price": 74.06
       },
       {
         "delivery": "2027-11",
-        "price": 73.23
+        "price": 73.02
       },
       {
         "delivery": "2027-12",
-        "price": 72.16
+        "price": 71.98
       },
       {
         "delivery": "2028-01",
@@ -73,7 +73,7 @@
       },
       {
         "delivery": "2028-06",
-        "price": 68.56
+        "price": 68.37
       },
       {
         "delivery": "2028-07",
@@ -97,7 +97,7 @@
       },
       {
         "delivery": "2028-12",
-        "price": 67.07
+        "price": 66.97
       },
       {
         "delivery": "2029-01",
@@ -109,7 +109,7 @@
       },
       {
         "delivery": "2029-03",
-        "price": 66.51
+        "price": 66.37
       },
       {
         "delivery": "2029-04",
@@ -146,15 +146,15 @@
     "data": [
       {
         "delivery": "2027-01",
-        "price": 3.569
+        "price": 3.583
       },
       {
         "delivery": "2027-02",
-        "price": 3.187
+        "price": 3.193
       },
       {
         "delivery": "2027-03",
-        "price": 2.37
+        "price": 2.371
       },
       {
         "delivery": "2027-04",
@@ -162,31 +162,31 @@
       },
       {
         "delivery": "2027-05",
-        "price": 2.404
+        "price": 2.405
       },
       {
         "delivery": "2027-06",
-        "price": 2.583
+        "price": 2.585
       },
       {
         "delivery": "2027-07",
-        "price": 2.862
+        "price": 2.864
       },
       {
         "delivery": "2027-08",
-        "price": 2.953
+        "price": 2.954
       },
       {
         "delivery": "2027-09",
-        "price": 2.946
+        "price": 2.947
       },
       {
         "delivery": "2027-10",
-        "price": 3.028
+        "price": 3.029
       },
       {
         "delivery": "2027-11",
-        "price": 3.314
+        "price": 3.315
       },
       {
         "delivery": "2027-12",
@@ -198,7 +198,7 @@
       },
       {
         "delivery": "2028-02",
-        "price": 4.065
+        "price": 4.064
       },
       {
         "delivery": "2028-03",
@@ -206,7 +206,7 @@
       },
       {
         "delivery": "2028-04",
-        "price": 3.067
+        "price": 3.069
       },
       {
         "delivery": "2028-05",
@@ -214,27 +214,27 @@
       },
       {
         "delivery": "2028-06",
-        "price": 3.28
+        "price": 3.276
       },
       {
         "delivery": "2028-07",
-        "price": 3.493
+        "price": 3.492
       },
       {
         "delivery": "2028-08",
-        "price": 3.532
+        "price": 3.531
       },
       {
         "delivery": "2028-09",
-        "price": 3.506
+        "price": 3.504
       },
       {
         "delivery": "2028-10",
-        "price": 3.55
+        "price": 3.549
       },
       {
         "delivery": "2028-11",
-        "price": 3.723
+        "price": 3.718
       },
       {
         "delivery": "2028-12",
@@ -286,7 +286,7 @@
       },
       {
         "delivery": "2029-12",
-        "price": 4.18
+        "price": 4.14
       }
     ]
   }
