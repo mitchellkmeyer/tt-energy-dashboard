@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-29T12:15:21.186100+00:00",
+  "generated_at": "2026-12-29T12:40:22.949350+00:00",
   "wti": {
     "date": "2026-12-29",
     "data": [
       {
         "delivery": "2027-02",
-        "price": 80.0
+        "price": 79.88
       },
       {
         "delivery": "2027-03",
-        "price": 79.34
+        "price": 79.23
       },
       {
         "delivery": "2027-04",
-        "price": 78.55
+        "price": 78.43
       },
       {
         "delivery": "2027-05",
-        "price": 77.74
+        "price": 77.53
       },
       {
         "delivery": "2027-06",
-        "price": 76.64
+        "price": 76.56
       },
       {
         "delivery": "2027-07",
-        "price": 75.92
+        "price": 75.64
       },
       {
         "delivery": "2027-08",
@@ -33,7 +33,7 @@
       },
       {
         "delivery": "2027-09",
-        "price": 73.59
+        "price": 73.6
       },
       {
         "delivery": "2027-10",
@@ -45,11 +45,11 @@
       },
       {
         "delivery": "2027-12",
-        "price": 70.8
+        "price": 70.74
       },
       {
         "delivery": "2028-01",
-        "price": 70.16
+        "price": 69.99
       },
       {
         "delivery": "2028-02",
@@ -69,7 +69,7 @@
       },
       {
         "delivery": "2028-06",
-        "price": 67.66
+        "price": 67.64
       },
       {
         "delivery": "2028-07",
@@ -93,7 +93,7 @@
       },
       {
         "delivery": "2028-12",
-        "price": 66.59
+        "price": 66.44
       },
       {
         "delivery": "2029-01",
@@ -133,7 +133,7 @@
       },
       {
         "delivery": "2029-12",
-        "price": 64.95
+        "price": 64.91
       }
     ]
   },
@@ -142,27 +142,27 @@
     "data": [
       {
         "delivery": "2027-01",
-        "price": 2.942
+        "price": 2.939
       },
       {
         "delivery": "2027-02",
-        "price": 2.77
+        "price": 2.758
       },
       {
         "delivery": "2027-03",
-        "price": 2.204
+        "price": 2.198
       },
       {
         "delivery": "2027-04",
-        "price": 2.203
+        "price": 2.199
       },
       {
         "delivery": "2027-05",
-        "price": 2.279
+        "price": 2.275
       },
       {
         "delivery": "2027-06",
-        "price": 2.476
+        "price": 2.473
       },
       {
         "delivery": "2027-07",
@@ -170,47 +170,47 @@
       },
       {
         "delivery": "2027-08",
-        "price": 2.869
+        "price": 2.867
       },
       {
         "delivery": "2027-09",
-        "price": 2.861
+        "price": 2.858
       },
       {
         "delivery": "2027-10",
-        "price": 2.936
+        "price": 2.937
       },
       {
         "delivery": "2027-11",
-        "price": 3.224
+        "price": 3.225
       },
       {
         "delivery": "2027-12",
-        "price": 3.909
+        "price": 3.91
       },
       {
         "delivery": "2028-01",
-        "price": 4.462
+        "price": 4.464
       },
       {
         "delivery": "2028-02",
-        "price": 3.993
+        "price": 3.994
       },
       {
         "delivery": "2028-03",
-        "price": 3.228
+        "price": 3.233
       },
       {
         "delivery": "2028-04",
-        "price": 3.025
+        "price": 3.027
       },
       {
         "delivery": "2028-05",
-        "price": 3.062
+        "price": 3.066
       },
       {
         "delivery": "2028-06",
-        "price": 3.242
+        "price": 3.248
       },
       {
         "delivery": "2028-07",
@@ -218,23 +218,23 @@
       },
       {
         "delivery": "2028-08",
-        "price": 3.501
+        "price": 3.504
       },
       {
         "delivery": "2028-09",
-        "price": 3.475
+        "price": 3.478
       },
       {
         "delivery": "2028-10",
-        "price": 3.519
+        "price": 3.522
       },
       {
         "delivery": "2028-11",
-        "price": 3.696
+        "price": 3.698
       },
       {
         "delivery": "2028-12",
-        "price": 4.25
+        "price": 4.248
       },
       {
         "delivery": "2029-01",
