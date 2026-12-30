@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-30T19:15:18.712889+00:00",
+  "generated_at": "2026-12-30T19:20:21.274447+00:00",
   "wti": {
-    "price": 76.98,
+    "price": 76.63,
     "prev_close": 78.93,
-    "change": -1.95,
-    "pct": -2.47,
-    "market_time": "2026-12-30T13:04:56-05:00",
+    "change": -2.3,
+    "pct": -2.91,
+    "market_time": "2026-12-30T14:04:58-05:00",
     "spark": [],
     "source": "yahoo"
   },
   "hh": {
-    "price": 2.742,
+    "price": 2.733,
     "prev_close": 3.08,
-    "change": -0.338,
-    "pct": -10.97,
-    "market_time": "2026-12-30T13:04:53-05:00",
+    "change": -0.347,
+    "pct": -11.27,
+    "market_time": "2026-12-30T14:04:57-05:00",
     "spark": [],
     "source": "yahoo"
   }
